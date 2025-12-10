@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Auto Dealership - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="navbar">
+            <div class="logo">VICK AUTO</div>
+            
+            <div class="hamburger" id="hamburger-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-links" id="nav-links-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1>Elevate Your Driving Experience</h1>
+            <p>Discover the finest vehicles with unparalleled service and transparency.</p>
+            <a href="#gallery" class="cta-button glass-button">Explore Models</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="gallery" class="gallery-section">
+            <h2>Featured Vehicles</h2>
+            <div class="car-grid">
+                
+                <div class="car-card glass-card" data-car-name="Apollo Cruiser SUV" data-car-details="A spacious, high-performance SUV with all-wheel drive and a panoramic roof.">
+                    <img src="ap.jpg" alt="White SUV" loading="lazy">
+                    <div class="car-info">
+                        <h3>Apollo Cruiser SUV</h3>
+                        <p class="price">$45,990</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card glass-card" data-car-name="Stardust Sedan X9" data-car-details="The ultimate luxury sedan. 300HP twin-turbo engine and custom leather interior.">
+                    <img src="ss.jpg" alt="Blue Sports Car" loading="lazy">
+                    <div class="car-info">
+                        <h3>Stardust Sedan X9</h3>
+                        <p class="price">$68,500</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card glass-card" data-car-name="Velocity Hatchback GT" data-car-details="Sporty and efficient, perfect for city driving. Excellent fuel economy.">
+                    <img src="vv.jpg" alt="Gray Hatchback" loading="lazy">
+                    <div class="car-info">
+                        <h3>Velocity Hatchback GT</h3>
+                        <p class="price">$22,150</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                </div>
+                
+                <div class="car-card glass-card" data-car-name="Horizon Pickup Truck" data-car-details="Heavy-duty truck with luxury trim, exceptional towing capacity, and off-road capability.">
+                    <img src="4.jpg" alt="Red Pickup Truck" loading="lazy">
+                    <div class="car-info">
+                        <h3>Horizon Pickup Truck</h3>
+                        <p class="price">$55,800</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card glass-card" data-car-name="Eternity Electric Coupe" data-car-details="Next-generation electric coupe. 0-60mph in 3.5 seconds. 400+ mile range.">
+                    <img src="5.jpg" alt="Silver Electric Coupe" loading="lazy">
+                    <div class="car-info">
+                        <h3>Eternity Electric Coupe</h3>
+                        <p class="price">$79,999</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                </div>
+
+                <div class="car-card glass-card" data-car-name="Phantom Luxury Van" data-car-details="Executive travel van with custom seating, privacy glass, and entertainment system.">
+                    <img src="6.jpg" alt="Black Passenger Van" loading="lazy">
+                    <div class="car-info">
+                        <h3>Phantom Luxury Van</h3>
+                        <p class="price">$95,000</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                </div>
+                
+            </div>
+            <a href="#" class="view-all-link">View All Inventory &rarr;</a>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-content glass-card">
+                <h2>Contact Us</h2>
+                <p>Have questions? Reach out to our team today.</p>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="cta-button glass-button">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Vick Auto. All rights reserved.</p>
+        <div class="social-links">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+    </footer>
+
+    <div id="car-modal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-button">&times;</span>
+            <h3 id="modal-car-name">Car Name</h3>
+            <p id="modal-car-details">Car Details Here</p>
+            <a href="07038943310" class="final-buy-link cta-button">Whatsapp</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
